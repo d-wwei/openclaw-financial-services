@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-review-fi-portfolio
 description: |
-  Review a fixed income portfolio with pricing, reference data, cashflows, and scenario analysis — usage: /review-fi-portfolio <ISIN1,ISIN2,...> [scenario e.g. +100bp]
+  Review a fixed income portfolio with pricing, reference data, cashflows, and scenario analysis. Usage: /review-fi-portfolio "ISIN1,ISIN2,..." [scenario, e.g. +100bp]
 user-invocable: true
 metadata: {}
 ---

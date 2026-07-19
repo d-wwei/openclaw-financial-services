@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-research-equity
 description: |
-  Generate a comprehensive equity research snapshot with consensus estimates, fundamentals, and price performance — usage: /research-equity <ticker e.g. AAPL> [period e.g. FY2024-FY2026]
+  Generate a comprehensive equity research snapshot with consensus estimates, fundamentals, and price performance. Usage: /research-equity "ticker, e.g. AAPL" [period, e.g. FY2024-FY2026]
 user-invocable: true
 metadata: {}
 ---

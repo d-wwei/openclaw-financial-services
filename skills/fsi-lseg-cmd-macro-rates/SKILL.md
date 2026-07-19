@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-macro-rates
 description: |
-  Build a macro and rates dashboard with economic indicators, yield curves, inflation, and swap spreads — usage: /macro-rates <country e.g. US> [timeframe e.g. 5Y]
+  Build a macro and rates dashboard with economic indicators, yield curves, inflation, and swap spreads. Usage: /macro-rates "country, e.g. US" [timeframe, e.g. 5Y]
 user-invocable: true
 metadata: {}
 ---

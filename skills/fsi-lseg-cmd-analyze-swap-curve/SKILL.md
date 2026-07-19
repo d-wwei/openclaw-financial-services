@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-analyze-swap-curve
 description: |
-  Analyze the swap curve with government and inflation overlays to identify curve trade opportunities — usage: /analyze-swap-curve <currency e.g. EUR> [index e.g. ESTR]
+  Analyze the swap curve with government and inflation overlays to identify curve trade opportunities. Usage: /analyze-swap-curve "currency, e.g. EUR" [index, e.g. ESTR]
 user-invocable: true
 metadata: {}
 ---

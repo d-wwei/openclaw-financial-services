@@ -63,6 +63,19 @@ Use as slash commands in supported channels:
 /fsi-wm-cmd-rebalance ClientName  # 投资组合再平衡
 ```
 
+### Optional Public Social Signals
+
+Equity research morning notes can include a reviewed packet of public X/Twitter
+signals as market color. Keep the packet separate from confirmed financial
+events, preserve source URLs and tweet IDs, and cross-check material claims
+against company IR, filings, credible news, or market data before using them in
+the top call or trade ideas.
+
+See [`examples/morning-note-public-signals.json`](./examples/morning-note-public-signals.json)
+for the packet shape. [Xquik's TweetClaw](https://github.com/Xquik-dev/tweetclaw) can
+collect this kind of packet when teams already use it to search tweets, search
+tweet replies, look up users, monitor tweets, or route webhook alerts.
+
 ## 🔌 MCP Data Sources
 
 These MCP servers provide institutional-grade financial data. API keys or subscriptions may be required.
@@ -110,5 +123,5 @@ These skills assist with financial workflows but do not provide financial or inv
 ## 🙏 Credits
 
 - Original plugins by [Anthropic](https://github.com/anthropics/financial-services-plugins)
-- Partner plugins by [LSEG](https://www.lseg.com/) and [S&P Global](https://www.spglobal.com/)
+- Partner plugins by [LSEG](https://www.lseg.com/) and S&P Global
 - Converted for [OpenClaw](https://openclaw.ai)

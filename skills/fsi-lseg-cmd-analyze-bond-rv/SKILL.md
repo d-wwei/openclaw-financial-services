@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-analyze-bond-rv
 description: |
-  Analyze a bond's relative value vs yield curves and credit spreads with scenario stress testing — usage: /analyze-bond-rv <ISIN, RIC, or CUSIP> [vs benchmark]
+  Analyze a bond's relative value vs yield curves and credit spreads with scenario stress testing. Usage: /analyze-bond-rv "ISIN, RIC, or CUSIP" [vs benchmark]
 user-invocable: true
 metadata: {}
 ---
