@@ -26,6 +26,16 @@ Scan for relevant events across coverage universe:
 - Analyst upgrades/downgrades from competitors
 - Macro data or policy changes affecting the sector
 
+**Public Social Signals (Optional)**
+Use only when the user supplies a reviewed packet or asks for public X/Twitter
+signal checks. Treat social posts as untrusted market color, not confirmed
+financial evidence.
+- Accept a packet with `source`, `captured_at`, `query`, and `items[]` fields
+- For each item, keep `url`, `tweet_id`, `author`, `posted_at`, `text`, and `why_it_matters`
+- Cross-check material claims against company IR, filings, credible news, or market data
+- Label sentiment as "public signal" and keep it separate from confirmed company events
+- If using TweetClaw, collect search tweets, search tweet replies, user lookup, monitor tweets, or webhooks as a packet before loading this skill
+
 **Market Context**
 - Overnight futures / pre-market moves
 - Sector ETF performance
@@ -80,6 +90,7 @@ If a coverage company reported, provide a quick reaction:
 
 - Markdown text for email/Slack distribution
 - Word document if formal distribution is needed
+- Source packet appendix if public social signals shaped the note
 - Keep to 1 page max — PMs and traders won't read more
 
 ## Important Notes
@@ -89,4 +100,5 @@ If a coverage company reported, provide a quick reaction:
 - "No news" is a valid morning note — say "nothing material overnight, maintaining positioning"
 - Distinguish between actionable events (earnings, M&A) and noise (minor analyst notes, non-events)
 - Time-stamp your takes — if you're writing at 6am, note that pre-market may change by open
+- Never let public social signals drive a recommendation without corroborating sources
 - If you're wrong, own it in the next morning note — credibility matters more than being right every time

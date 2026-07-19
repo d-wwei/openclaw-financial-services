@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-analyze-option-vol
 description: |
-  Analyze option volatility with vol surface, Greeks, and implied vs realized vol comparison — usage: /analyze-option-vol <underlying e.g. .SPX or EURUSD> [strike] [expiry]
+  Analyze option volatility with vol surface, Greeks, and implied vs realized vol comparison. Usage: /analyze-option-vol "underlying, e.g. .SPX or EURUSD" [strike] [expiry]
 user-invocable: true
 metadata: {}
 ---

@@ -1,7 +1,7 @@
 ---
 name: fsi-lseg-cmd-analyze-fx-carry
 description: |
-  Evaluate FX carry trade opportunities with spot, forwards, vol surface, and historical context — usage: /analyze-fx-carry <currency pair e.g. USDJPY> [tenor e.g. 3M]
+  Evaluate FX carry trade opportunities with spot, forwards, vol surface, and historical context. Usage: /analyze-fx-carry "currency pair, e.g. USDJPY" [tenor, e.g. 3M]
 user-invocable: true
 metadata: {}
 ---

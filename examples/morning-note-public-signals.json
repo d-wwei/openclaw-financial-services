@@ -1,0 +1,26 @@
+{
+  "source": "TweetClaw public X/Twitter search packet",
+  "captured_at": "2026-06-12T12:00:00Z",
+  "query": "$AAPL earnings guidance",
+  "workflow": "fsi-er-morning-note",
+  "items": [
+    {
+      "url": "https://x.com/example/status/1234567890",
+      "tweet_id": "1234567890",
+      "author": "@example",
+      "posted_at": "2026-06-12T11:45:00Z",
+      "text": "Example public market-color post for analyst review.",
+      "why_it_matters": "Shows a repeated investor question to verify against IR, filings, news, or market data."
+    }
+  ],
+  "review": {
+    "analyst": "Initials",
+    "checked_against": [
+      "company IR",
+      "filings",
+      "credible news",
+      "market data"
+    ],
+    "notes": "Replace this example with reviewed source notes before using it in a morning note."
+  }
+}
